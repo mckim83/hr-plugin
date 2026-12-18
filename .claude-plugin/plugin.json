@@ -1,0 +1,13 @@
+{
+  "name": "hr-plugin",
+  "version": "0.2.0",
+  "description": "HR 퇴직 위험 예측(hr-risk) 및 오프라인 HTML 대시보드 생성(make_dashboard) 플러그인",
+  "author": {
+    "name": "HR Team"
+  },
+  "skills": [
+    "./hr-risk",
+    "./make_dashboard",
+    "./monthly-report"
+  ]
+}
